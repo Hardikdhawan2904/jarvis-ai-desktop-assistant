@@ -1,0 +1,30 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Data / models (user-specific)
+data/*.json
+data/*.log
+models/face_encodings.pkl
+
+# Screenshots
+*.png
+!assets/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
